@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*ini sesuai dengan isi nya*/
+        a[target="_blank"] {
+            color: aqua;
+        }
+        /*merubah yang memiliki title belajar*/
+        p[title~="belajar"] {
+            color: red;
+        }
+        /*mengambil title yang hanya "belajar" dan -*/
+        p[title|="belajar"] {
+            text-transform: uppercase;
+        }
+        /*merubah yang value nya di awal*/
+        p[title^="belajar"] {
+            text-align: center;
+        }
+        /*merubah yang value nya di belakang atau hanya 1 value*/
+        p[title$="belajar"] {
+            background-color: black;
+        }
+        /*merubah semua yang ada value "belajar" tanpa syarat*/
+        p[title*="belajar"] {
+            font-style: italic ;
+        }
+
+        /*selector bisa tanpa tag dan menggunakan class atau id*/
+        [title*="belajar"] {
+            font-display: block;
+        }
+    </style>
+</head>
+<body>
+    <a href="" target="_self">contoh 1</a>
+    <a href="" >contoh 1</a>
+    <a href="" target="_blank">contoh 1</a>
+    <a href="" >contoh 1</a>
+
+    <p title="belajar pemrograman">belajar</p>
+    <p title="belajar">belajar</p>
+    <p title="pemrograman belajar">belajar</p>
+    <p title="belajarpemrograman">belajar</p>
+    <p title="belajar-pemrograman">belajar</p>
+</body>
+</html>

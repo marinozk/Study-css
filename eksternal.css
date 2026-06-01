@@ -1,0 +1,11 @@
+        /*ini bagian h1*/
+        h1 {
+            color: aqua;
+            font-size: 80px;
+        }
+        /*ini bagian h2*/
+        h2 {
+            color: aliceblue;
+            background-color: black;
+            font-style: italic;
+        }
